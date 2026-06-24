@@ -1,0 +1,127 @@
+.alarmas-page{
+    flex:1;
+    background:#fff;
+    padding:40px;
+    position:relative;
+}
+
+.alarmas-page h1{
+    font-size:64px;
+    font-weight:bold;
+    margin-bottom:40px;
+}
+
+.alarma-card{
+    width:520px;
+    min-height:250px;
+
+    background:#E6E6E6;
+
+    border-radius:25px;
+
+    padding:25px;
+}
+
+.hora{
+    font-size:72px;
+    font-weight:bold;
+}
+
+.tiempo-restante{
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.alarma-card h3{
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.dias{
+    display:flex;
+    gap:10px;
+}
+
+.dias span{
+    width:40px;
+    height:40px;
+
+    border-radius:50%;
+
+    background:#AFAFAF;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    font-size:14px;
+}
+
+.btn-float{
+    position:absolute;
+
+    right:40px;
+    bottom:40px;
+
+    width:80px;
+    height:80px;
+
+    border:none;
+    border-radius:50%;
+
+    font-size:45px;
+
+    cursor:pointer;
+}
+
+.modal{
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,.4);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.oculto{
+    display:none;
+}
+
+.modal-contenido{
+
+    width:400px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.modal-contenido input,
+.modal-contenido select{
+
+    height:45px;
+
+    border:none;
+
+    background:#E6E6E6;
+
+    border-radius:10px;
+
+    padding:10px;
+}
+
+.acciones{
+
+    display:flex;
+    justify-content:end;
+    gap:10px;
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="./calendario-style.css">
+
+    <title>Calendario</title>
+</head>
+<body>
+
+<div class="contenedor">
+
+    <aside class="sidebar">
+
+        <div class="icono">
+            <i class="fa-regular fa-circle-user"></i>
+        </div>
+
+        <div class="icono" id="btnNotas">
+            <i class="fa-regular fa-note-sticky"></i>
+        </div>
+
+        <div class="icono activo">
+            <i class="fa-regular fa-calendar"></i>
+        </div>
+
+        <div class="icono" id="btnAlarmas">
+            <i class="fa-regular fa-clock"></i>
+        </div>
+
+        <div class="configuracion">
+            <i class="fa-solid fa-gear"></i>
+        </div>
+
+    </aside>
+
+    <main class="calendario-page">
+
+        <h1>CALENDARIO</h1>
+        <div class="calendario-grid">
+
+            <div class="dia">Dom</div>
+            <div class="dia">Lun</div>
+            <div class="dia">Mar</div>
+            <div class="dia">Mié</div>
+            <div class="dia">Jue</div>
+            <div class="dia">Vie</div>
+            <div class="dia">Sáb</div>
+      </div>
+
+<div id="contenedor-eventos"></div>
+
+        <div id="contenedor-eventos"></div>
+
+        <button class="btn-float">+</button>
+
+    </main>
+
+</div>
+
+<div id="modalCalendario" class="modal oculto">
+
+    <div class="modal-contenido">
+
+        <h2>Nuevo Evento</h2>
+
+        <input type="text"id="tituloEvento" placeholder="Título">
+
+        <input type="date"  id="fechaEvento" placeholder="FechaEvento">
+
+        <input type="time"id="horaEvento"placeholder="HoraEvento">
+
+        <div class="acciones">
+
+            <button id="guardarEvento">
+                Guardar
+            </button>
+
+            <button id="cancelarEvento">
+                Cancelar
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script type="module" src="./calendario.js"></script>
+
+</body>
+</html>

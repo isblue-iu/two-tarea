@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login/login-style.css">
+    <title>Two</title>
+</head>
+<body>
+    <div class="contenedor">
+
+        <aside class="sidebar">
+
+            <div class="icono activo">
+                <i class="fa-regular fa-circle-user"></i>
+            </div>
+
+            <div class="icono">
+                <i class="fa-regular fa-clipboard"></i>
+            </div>
+
+            <div class="icono">
+                <i class="fa-regular fa-calendar"></i>
+            </div>
+
+            <div class="icono">
+                <i class="fa-regular fa-clock"></i>
+            </div>
+
+            <div class="configuracion">
+                <i class="fa-solid fa-gear"></i>
+            </div>
+        </aside>
+
+        <main class="login-page">
+            <button class="cerrar">x</button>
+
+            <div class="login-card">
+                <h1>Two</h1>
+                <h2>Inicia Sesion</h2>
+
+                <label for="correo">Correo electronico</label>
+                <input type="email" id="correo" name="correo">
+
+                <label for="contraseña">Contraseña</label>
+                <input type="password" id="contraseña" name="contraseña">
+
+                <p>o inicia sesión con:</p>
+
+                <div class="sociales">
+                    <button id="gmailBtn">G</button>
+                    <button id="microsoftBtn">⊞</button>
+                    <button id="facebookBtn">f</button>
+                </div>
+
+                <button id="loginBtn">Inicia sesion</button>
+                <a href="#">¿Olvidaste tu contraseña?</a>
+
+            </div>
+
+        </main>
+
+    </div>
+    <script type="module" src="login/login.js"></script>
+</body>
+</html>

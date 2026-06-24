@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="./notas-style.css">
+    <title>Mis notas</title>
+</head>
+<body>
+    <div class="contenedor">
+
+        <aside class="sidebar">
+
+            <div class="icono">
+                <i class="fa-regular fa-circle-user"></i>
+            </div>
+
+            <div class="icono activo">
+                <i class="fa-regular fa-note-sticky"></i>
+            </div>
+
+            <div class="icono" id="btnCalendario">
+                <i class="fa-regular fa-calendar"></i>
+            </div>
+
+            <div class="icono" id="btnAlarmas">
+                <i class="fa-regular fa-clock"></i>
+            </div>
+
+            <div class="configuracion">
+                <i class="fa-solid fa-gear"></i>
+            </div>
+        </aside>
+
+        <main class="notas-page">
+
+            <h1>MIS NOTAS</h1>
+
+            <div class="barra-superior">
+                 
+                <input type="text" placeholder="Buscar">
+
+                <select id="ordenarNota" title="Ordenar Nota">
+                    <option>Ordenar</option>
+                    <option>Título</option>
+                    <option>Fecha</option>
+                </select>
+
+            </div>
+
+            <hr>
+
+            <div class="contenedor-notas">
+
+                <div class="nota-card">
+                    <h3>Nota Titulo 1</h3>
+                    <p>Lorem ipsum, dolor sit amet. juibuhbsdbdbvhuwfbvgr</p>
+                </div>
+            </div>
+
+            <button class="btn-float">+</button>
+        </main>
+    </div>
+    <div id="modalNota" class="modal oculto">
+
+        <div class="modal-contenido">
+            <h2> Nueva Nota</h2>
+            <input type="text" id="tituloNota" placeholder="Titulo">
+            <textarea id="contenidoNota" placeholder="Contenido"></textarea>
+
+            <select id="tipoNota" title="tipoNota">
+                <option value="simple">Nota simple</option>
+                <option value="fijada">Nota fijada</option>
+            </select>
+
+            <div class="acciones">
+                <button id="guardarNota">Guardar</button>
+                <button id="cancelarNota">Cancelar</button>
+            </div>
+
+        </div>
+
+    </div>
+    <script type="module" src="./notas.js"></script>
+</body>
+</html>

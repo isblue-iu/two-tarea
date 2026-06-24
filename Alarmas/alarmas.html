@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="./alarmas-style.css">
+
+    <title>Mis Alarmas</title>
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <aside class="sidebar">
+
+            <div class="icono">
+                <i class="fa-regular fa-circle-user"></i>
+            </div>
+
+            <div class="icono" id="btnNotas">
+                <i class="fa-regular fa-note-sticky"></i>
+            </div>
+
+            <div class="icono" id="Calendario">
+                <i class="fa-regular fa-calendar"></i>
+            </div>
+
+            <div class="icono activo">
+                <i class="fa-regular fa-clock"></i>
+            </div>
+
+            <div class="configuracion">
+                <i class="fa-solid fa-gear"></i>
+            </div>
+
+        </aside>
+
+        <main class="alarmas-page">
+
+            <h1>Alarmas utilizadas</h1>
+
+            <div id="contenedor-alarmas">
+
+                <div class="alarma-card">
+
+                    <div class="hora">
+                        7:00 A.M.
+                    </div>
+
+                    <p class="tiempo-restante">
+                        en 9 horas, 15 min
+                    </p>
+
+                    <h3>Titulo</h3>
+
+                    <div class="dias">
+                        <span>Do</span>
+                        <span>Lu</span>
+                        <span>Ma</span>
+                        <span>Mi</span>
+                        <span>Ju</span>
+                        <span>Vi</span>
+                        <span>Sa</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="btn-float">+</button>
+
+        </main>
+
+    </div>
+
+    <div id="modalAlarma" class="modal oculto">
+
+        <div class="modal-contenido">
+
+            <h2>Nueva Alarma</h2>
+
+            <input type="time" id="horaAlarma" placeholder="time">
+            <input type="text" id="tituloAlarma" placeholder="Título">
+
+            <select id="tipoAlarma" title="tipoAlarma">
+                <option value="normal">Normal</option>
+                <option value="prioridad">Prioridad</option>
+            </select>
+
+            <div class="acciones">
+
+                <button id="guardarAlarma">
+                    Guardar
+                </button>
+
+                <button id="cancelarAlarma">
+                    Cancelar
+                </button>
+
+            </div>
+      </div>
+  </div>
+
+    <script type="module" src="./alarma.js"></script>
+
+</body>
+</html>
